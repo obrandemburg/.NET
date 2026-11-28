@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+**/.vs/
+
+# Build do .NET
+bin/
+obj/
+
+# Arquivos temporários
+*.user
+*.suo
+*.cache
+
+# Logs
+*.log
